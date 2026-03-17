@@ -2,7 +2,7 @@
 
 ## Projeto
 - [Home](Home)
-- [Visão Geral](Visao-Geral)
+
 
 ## Requisitos
 - [Requisitos](Requisitos)
@@ -15,5 +15,6 @@
 - [Arquitetura](Arquitetura)
 - [Modelagem BD](Modelagem-BD)
 
-## Testes
-- [Testes](Testes)
+## Tecnologia e linguagens 
+- [Tecnologia e linguagens ](Tecnologia e linguagens )
+
