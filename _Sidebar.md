@@ -16,5 +16,5 @@
 - [Modelagem BD](Modelagem-BD)
 
 ## Tecnologia e linguagens 
-- [Tecnologia e linguagens ](Tecnologia e linguagens )
+- [Tecnologia  ](Tecnologia )
 
